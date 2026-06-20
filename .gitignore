@@ -1,0 +1,11 @@
+# Screenshots
+*.png
+*.jpg.bak
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
